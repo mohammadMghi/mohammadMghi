@@ -1,8 +1,6 @@
 <h1 align="center">Hi 👋, I'm Mohammad</h1>
 <h3 align="center">Backend developer</h3>
 
-- 🔭 I’m currently working on **Chatchee**
-
 <h3 align="left">Connect with me:</h3>
 mohammadmghig@gmail.com
 <p align="left">
