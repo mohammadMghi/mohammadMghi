@@ -1,12 +1,32 @@
 <h1 align="center">Hi 👋, I'm Mohammad</h1>
-<h3 align="center">Backend developer</h3>
 
-<h3 align="left">Connect with me:</h3>
-mohammadmghig@gmail.com
-Telegram : @MohammadMghi
+<h3 align="center">
+Backend Engineer • Software Architecture • Distributed Systems
+</h3>
 
-<p align="left">
+<p align="center">
+  I build backend systems, explore distributed architectures,<br/>
+  and enjoy understanding how systems behave under real-world constraints.
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="mailto:mohammadmghig@gmail.com">
+    <img src="https://img.shields.io/badge/Email-mohammadmghig%40gmail.com-red?style=flat-square&logo=gmail" />
+  </a>
+  <a href="https://t.me/MohammadMghi">
+    <img src="https://img.shields.io/badge/Telegram-%40MohammadMghi-blue?style=flat-square&logo=telegram" />
+  </a>
+</p>
+
+---
+
+## 🧠 About Me
+
+```text
+Backend Engineer
+       │
+       ├── Building APIs & backend services
+       ├── Designing distributed systems
+       ├── Exploring system reliability & scalability
+       ├── Event-driven architectures
+       └── Learning by building real systems
