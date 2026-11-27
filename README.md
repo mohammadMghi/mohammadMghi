@@ -5,8 +5,8 @@ Backend Engineer • Software Architecture • Distributed Systems
 </h3>
 
 <p align="center">
-  I build backend systems, explore distributed architectures,<br/>
-  and enjoy understanding how systems behave under real-world constraints.
+  I'm a Software Engineer with almost 10 years of experience in multiple languages (PHP, Java, Golang),
+  loving problem-solving, distributed systems, and complexity!
 </p>
 
 <p align="center">
