@@ -14,6 +14,9 @@ Backend Engineer • Software Architecture • Distributed Systems
     <img src="https://img.shields.io/badge/Email-mohammadmghig%40gmail.com-red?style=flat-square&logo=gmail" />
   </a>
   <a href="https://t.me/MohammadMghi">
+    <img src="https://img.shields.io/badge/Telegram-%40MohammadMghi-blue?style=flat-square&logo=telegram" />
+  </a> 
+  <a href="https://medium.com/@mohammadmghig">
     <img src="https://img.shields.io/badge/Telegram-%40MohammadMghi-blue?style=flat-square&logo=medium.com" />
   </a> 
 </p>
